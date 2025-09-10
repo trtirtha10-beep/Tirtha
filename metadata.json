@@ -1,0 +1,5 @@
+{
+  "name": "BioQuest AI - NEET Prep Quiz Generator",
+  "description": "An AI-powered quiz generator that creates comprehensive multiple-choice questions for NEET biology preparation from user-provided NCERT textbook excerpts.",
+  "requestFramePermissions": []
+}
